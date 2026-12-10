@@ -4,7 +4,7 @@ export const PROFILE = {
   role: 'Full-Stack Software Developer',
   email: 'sriharsha.nallapareddy@gmail.com',
   github: 'https://github.com/vs-harsha',
-  linkedin: 'https://www.linkedin.com/in/vs-harsha/',
+  linkedin: 'https://www.linkedin.com/in/vs-harsha',
   location: 'Andhra Pradesh, India',
   // Paste your Google Drive / hosted PDF resume link here (or '/resume.pdf' if placed in public/resume.pdf)
   resumeUrl: 'https://drive.google.com/file/d/1KdoOXyqKWRxpdg7q_umEOgB_Nkf7ka2X/view?usp=drivesdk',
